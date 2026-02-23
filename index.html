@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Clínica Podológica C. Muñoz Velasco | Podólogo en Peñaranda de Bracamonte</title>
+    <meta name="description" content="Clínica Podológica C. Muñoz Velasco en Peñaranda de Bracamonte, Salamanca. Tratamientos especializados: quiropodia, uñas encarnadas, plantillas personalizadas, pie diabético. Cita: 635 14 03 34">
+    <meta name="keywords" content="podólogo Peñaranda de Bracamonte, clínica podológica Salamanca, podología, quiropodia, plantillas ortopédicas, pie diabético, uñas encarnadas">
+    <meta name="author" content="Clínica Podológica C. Muñoz Velasco">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.clinicapodologica-penaranda.es/">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.clinicapodologica-penaranda.es/">
+    <meta property="og:title" content="Clínica Podológica C. Muñoz Velasco | Peñaranda de Bracamonte">
+    <meta property="og:description" content="Especialistas en salud del pie. Tratamientos de quiropodia, plantillas personalizadas, pie diabético y más. Pide tu cita.">
+    <meta property="og:image" content="https://www.clinicapodologica-penaranda.es/og-image.jpg">
+    <meta property="og:locale" content="es_ES">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Clínica Podológica C. Muñoz Velasco | Peñaranda de Bracamonte">
+    <meta name="twitter:description" content="Especialistas en salud del pie. Tratamientos de quiropodia, plantillas personalizadas, pie diabético y más.">
+    
+    <!-- Geo Tags para SEO Local -->
+    <meta name="geo.region" content="ES-SA">
+    <meta name="geo.placename" content="Peñaranda de Bracamonte">
+    <meta name="geo.position" content="40.9167;-5.2167">
+    <meta name="ICBM" content="40.9167, -5.2167">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦶</text></svg>">
+    
+    <!-- Preconnect para rendimiento -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Fuentes -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ========================================
+           CSS Variables - Sistema de diseño
+           ======================================== */
+        :root {
+            /* Paleta: Azul profesional médico con acentos naranja */
+            --color-primary: #1E5A8C;        /* Azul principal - confianza médica */
+            --color-primary-light: #2A7AB8;
+            --color-primary-dark: #14405F;
+            --color-accent: #E67E22;          /* Naranja - calidez y energía */
+            --color-accent-light: #F39C12;
+            
+            --color-bg: #FFFFFF;              /* Blanco puro */
+            --color-bg-alt: #F5F8FA;          /* Azul muy claro para secciones alternas */
+            --color-text: #2C3E50;            /* Azul oscuro para texto */
+            --color-text-light: #5D6D7E;
+            --color-text-muted: #8E9EAB;
+            
+            --color-white: #FFFFFF;
+            --color-border: #D6E4ED;
+            
+            /* Tipografía */
+            --font-display: 'Quicksand', 'Nunito', sans-serif;
+            --font-body: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+            
+            /* Espaciado */
+            --space-xs: 0.5rem;
+            --space-sm: 1rem;
+            --space-md: 1.5rem;
+            --space-lg: 2.5rem;
+            --space-xl: 4rem;
+            --space-2xl: 6rem;
+            
+            /* Bordes y sombras */
+            --radius-sm: 4px;
+            --radius-md: 8px;
+            --radius-lg: 16px;
+            --shadow-soft: 0 4px 20px rgba(30, 90, 140, 0.08);
+            --shadow-medium: 0 8px 30px rgba(30, 90, 140, 0.12);
+            
+            /* Transiciones */
+            --transition-fast: 0.2s ease;
+            --transition-medium: 0.3s ease;
+        }
+
+        /* ========================================
+           Reset y Base
+           ======================================== */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            font-weight: 400;
+            line-height: 1.7;
+            color: var(--color-text);
+            background-color: var(--color-bg);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* ========================================
+           Tipografía
+           ======================================== */
+        h1, h2, h3, h4 {
+            font-family: var(--font-display);
+            font-weight: 600;
+            line-height: 1.2;
+            color: var(--color-primary-dark);
+        }
+
+        h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 700;
+        }
+
+        h2 {
+            font-size: clamp(1.75rem, 4vw, 2.5rem);
+        }
+
+        h3 {
+            font-size: clamp(1.25rem, 3vw, 1.5rem);
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        /* ========================================
+           Layout y Contenedores
+           ======================================== */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--space-md);
+        }
+
+        section {
+            padding: var(--space-xl) 0;
+        }
+
+        @media (min-width: 768px) {
+            section {
+                padding: var(--space-2xl) 0;
+            }
+        }
+
+        /* ========================================
+           Header / Navegación
+           ======================================== */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(253, 251, 248, 0.95);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--color-border);
+            transition: var(--transition-medium);
+        }
+
+        .header.scrolled {
+            box-shadow: var(--shadow-soft);
+        }
+
+        .header__inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: var(--space-sm) var(--space-md);
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: var(--space-xs);
+        }
+
+        .logo__icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-primary-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+        }
+
+        .logo__text {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--color-primary-dark);
+            display: none;
+        }
+
+        @media (min-width: 480px) {
+            .logo__text {
+                display: block;
+            }
+        }
+
+        /* Navegación Mobile */
+        .nav {
+            display: flex;
+            align-items: center;
+        }
+
+        .nav__toggle {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: var(--space-xs);
+            z-index: 1001;
+        }
+
+        .nav__toggle span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--color-primary);
+            transition: var(--transition-fast);
+            border-radius: 2px;
+        }
+
+        .nav__toggle.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+
+        .nav__toggle.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .nav__toggle.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+
+        .nav__menu {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 75%;
+            max-width: 300px;
+            height: 100vh;
+            background: var(--color-white);
+            padding: 80px var(--space-lg) var(--space-lg);
+            transition: right var(--transition-medium);
+            box-shadow: -10px 0 30px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-sm);
+        }
+
+        .nav__menu.active {
+            right: 0;
+        }
+
+        .nav__link {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: var(--color-text);
+            padding: var(--space-sm) 0;
+            border-bottom: 1px solid var(--color-border);
+            transition: var(--transition-fast);
+        }
+
+        .nav__link:hover,
+        .nav__link:focus {
+            color: var(--color-primary);
+        }
+
+        .nav__overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition-medium);
+            z-index: 999;
+        }
+
+        .nav__overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Navegación Desktop */
+        @media (min-width: 768px) {
+            .nav__toggle {
+                display: none;
+            }
+
+            .nav__menu {
+                position: static;
+                width: auto;
+                height: auto;
+                max-width: none;
+                background: transparent;
+                padding: 0;
+                box-shadow: none;
+                flex-direction: row;
+                gap: var(--space-lg);
+            }
+
+            .nav__link {
+                font-size: 0.95rem;
+                padding: var(--space-xs) 0;
+                border-bottom: 2px solid transparent;
+            }
+
+            .nav__link:hover,
+            .nav__link:focus {
+                border-bottom-color: var(--color-accent);
+            }
+
+            .nav__overlay {
+                display: none;
+            }
+        }
+
+        /* ========================================
+           Hero Section
+           ======================================== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: 80px;
+            background: linear-gradient(
+                135deg,
+                var(--color-bg) 0%,
+                var(--color-bg-alt) 50%,
+                var(--color-bg) 100%
+            );
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -30%;
+            width: 80%;
+            height: 150%;
+            background: radial-gradient(
+                ellipse at center,
+                rgba(45, 90, 74, 0.03) 0%,
+                transparent 70%
+            );
+            pointer-events: none;
+        }
+
+        .hero__content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            padding: var(--space-lg) 0;
+        }
+
+        .hero__badge {
+            display: inline-block;
+            background: var(--color-white);
+            color: var(--color-primary);
+            font-size: 0.85rem;
+            font-weight: 500;
+            padding: var(--space-xs) var(--space-sm);
+            border-radius: 50px;
+            margin-bottom: var(--space-md);
+            box-shadow: var(--shadow-soft);
+            letter-spacing: 0.5px;
+        }
+
+        .hero__title {
+            margin-bottom: var(--space-md);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        .hero__title span {
+            color: var(--color-accent);
+        }
+
+        .hero__subtitle {
+            font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+            color: var(--color-text-light);
+            max-width: 600px;
+            margin: 0 auto var(--space-lg);
+            font-weight: 300;
+            animation: fadeInUp 0.8s ease 0.2s forwards;
+            opacity: 0;
+        }
+
+        .hero__cta {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-sm);
+            align-items: center;
+            animation: fadeInUp 0.8s ease 0.4s forwards;
+            opacity: 0;
+        }
+
+        @media (min-width: 480px) {
+            .hero__cta {
+                flex-direction: row;
+                justify-content: center;
+            }
+        }
+
+        /* Botones */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-xs);
+            padding: var(--space-sm) var(--space-lg);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            font-weight: 500;
+            border-radius: var(--radius-md);
+            cursor: pointer;
+            transition: var(--transition-fast);
+            border: none;
+            text-align: center;
+            min-width: 180px;
+        }
+
+        .btn--primary {
+            background: var(--color-primary);
+            color: var(--color-white);
+            box-shadow: 0 4px 15px rgba(30, 90, 140, 0.3);
+        }
+
+        .btn--primary:hover,
+        .btn--primary:focus {
+            background: var(--color-primary-light);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(30, 90, 140, 0.35);
+        }
+
+        .btn--secondary {
+            background: var(--color-white);
+            color: var(--color-primary);
+            border: 2px solid var(--color-primary);
+        }
+
+        .btn--secondary:hover,
+        .btn--secondary:focus {
+            background: var(--color-primary);
+            color: var(--color-white);
+        }
+
+        .btn__icon {
+            font-size: 1.1rem;
+        }
+
+        /* ========================================
+           Section Header (reutilizable)
+           ======================================== */
+        .section-header {
+            text-align: center;
+            margin-bottom: var(--space-xl);
+        }
+
+        .section-header__label {
+            display: inline-block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--color-accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: var(--space-sm);
+        }
+
+        .section-header__title {
+            margin-bottom: var(--space-sm);
+        }
+
+        .section-header__line {
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+            margin: 0 auto;
+            border-radius: 2px;
+        }
+
+        /* ========================================
+           Sobre Nosotros
+           ======================================== */
+        .about {
+            background: var(--color-white);
+        }
+
+        .about__content {
+            display: grid;
+            gap: var(--space-lg);
+            align-items: center;
+        }
+
+        @media (min-width: 768px) {
+            .about__content {
+                grid-template-columns: 1fr 1fr;
+                gap: var(--space-xl);
+            }
+        }
+
+        .about__image {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            aspect-ratio: 4/3;
+            background: linear-gradient(
+                135deg,
+                var(--color-bg-alt) 0%,
+                var(--color-border) 100%
+            );
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .about__image-placeholder {
+            font-size: 4rem;
+            opacity: 0.5;
+        }
+
+        .about__image::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            width: 100px;
+            height: 100px;
+            background: var(--color-accent);
+            opacity: 0.1;
+            border-radius: 50%;
+        }
+
+        .about__text h2 {
+            margin-bottom: var(--space-md);
+        }
+
+        .about__text p {
+            color: var(--color-text-light);
+        }
+
+        .about__features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-sm);
+            margin-top: var(--space-md);
+        }
+
+        .about__feature {
+            display: flex;
+            align-items: center;
+            gap: var(--space-xs);
+            font-size: 0.95rem;
+            color: var(--color-text);
+        }
+
+        .about__feature-icon {
+            color: var(--color-primary);
+            font-size: 1.1rem;
+        }
+
+        /* ========================================
+           Servicios
+           ======================================== */
+        .services {
+            background: var(--color-bg-alt);
+        }
+
+        .services__grid {
+            display: grid;
+            gap: var(--space-md);
+        }
+
+        @media (min-width: 480px) {
+            .services__grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 992px) {
+            .services__grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .service-card {
+            background: var(--color-white);
+            padding: var(--space-lg);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition-medium);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform var(--transition-medium);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-card__icon {
+            width: 56px;
+            height: 56px;
+            background: linear-gradient(135deg, var(--color-bg-alt), var(--color-bg));
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.75rem;
+            margin-bottom: var(--space-md);
+        }
+
+        .service-card__title {
+            margin-bottom: var(--space-xs);
+            font-size: 1.15rem;
+        }
+
+        .service-card__description {
+            color: var(--color-text-light);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 0;
+        }
+
+        /* ========================================
+           Contacto
+           ======================================== */
+        .contact {
+            background: var(--color-white);
+        }
+
+        .contact__content {
+            display: grid;
+            gap: var(--space-lg);
+        }
+
+        @media (min-width: 768px) {
+            .contact__content {
+                grid-template-columns: 1fr 1fr;
+                gap: var(--space-xl);
+            }
+        }
+
+        .contact__info {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-md);
+        }
+
+        .contact__item {
+            display: flex;
+            gap: var(--space-md);
+            padding: var(--space-md);
+            background: var(--color-bg);
+            border-radius: var(--radius-md);
+            transition: var(--transition-fast);
+        }
+
+        .contact__item:hover {
+            background: var(--color-bg-alt);
+        }
+
+        .contact__item-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--color-primary);
+            color: var(--color-white);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .contact__item-content h3 {
+            font-size: 1rem;
+            font-family: var(--font-body);
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .contact__item-content p,
+        .contact__item-content a {
+            color: var(--color-text-light);
+            font-size: 0.95rem;
+            margin-bottom: 0;
+        }
+
+        .contact__item-content a {
+            transition: var(--transition-fast);
+        }
+
+        .contact__item-content a:hover {
+            color: var(--color-primary);
+        }
+
+        .contact__map {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            aspect-ratio: 4/3;
+            background: var(--color-bg-alt);
+        }
+
+        .contact__map iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* CTA Final */
+        .contact__cta {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: var(--space-xl);
+            background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+            border-radius: var(--radius-lg);
+            color: var(--color-white);
+            margin-top: var(--space-md);
+        }
+
+        .contact__cta h3 {
+            color: var(--color-white);
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            margin-bottom: var(--space-sm);
+        }
+
+        .contact__cta p {
+            opacity: 0.9;
+            margin-bottom: var(--space-md);
+        }
+
+        .contact__cta .btn--primary {
+            background: var(--color-white);
+            color: var(--color-primary);
+        }
+
+        .contact__cta .btn--primary:hover {
+            background: var(--color-accent-light);
+            color: var(--color-white);
+        }
+
+        /* ========================================
+           Footer
+           ======================================== */
+        .footer {
+            background: var(--color-primary-dark);
+            color: rgba(255, 255, 255, 0.8);
+            padding: var(--space-lg) 0;
+        }
+
+        .footer__inner {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: var(--space-sm);
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .footer__inner {
+                flex-direction: row;
+                justify-content: space-between;
+                text-align: left;
+            }
+        }
+
+        .footer__logo {
+            display: flex;
+            align-items: center;
+            gap: var(--space-xs);
+            color: var(--color-white);
+        }
+
+        .footer__logo-icon {
+            font-size: 1.5rem;
+        }
+
+        .footer__logo-text {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .footer__copy {
+            font-size: 0.9rem;
+            margin: 0;
+        }
+
+        /* ========================================
+           Animaciones
+           ======================================== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Intersection Observer animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Stagger para cards */
+        .service-card {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.5s ease, transform 0.5s ease, box-shadow 0.3s ease;
+        }
+
+        .service-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ========================================
+           Utilidades
+           ======================================== */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        /* Focus visible para accesibilidad */
+        :focus-visible {
+            outline: 3px solid var(--color-accent);
+            outline-offset: 2px;
+        }
+
+        /* Reducir movimiento si el usuario lo prefiere */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+
+            html {
+                scroll-behavior: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" role="banner">
+        <div class="header__inner">
+            <a href="#inicio" class="logo" aria-label="Ir al inicio">
+                <div class="logo__icon" aria-hidden="true">🦶</div>
+                <span class="logo__text">C. Muñoz Velasco</span>
+            </a>
+            
+            <nav class="nav" role="navigation" aria-label="Navegación principal">
+                <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <ul class="nav__menu" id="nav-menu">
+                    <li><a href="#inicio" class="nav__link">Inicio</a></li>
+                    <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
+                    <li><a href="#servicios" class="nav__link">Servicios</a></li>
+                    <li><a href="#contacto" class="nav__link">Contacto</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav__overlay" aria-hidden="true"></div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero__content">
+                    <span class="hero__badge">📍 Peñaranda de Bracamonte</span>
+                    <h1 id="hero-title" class="hero__title">
+                        Clínica Podológica<br>
+                        <span>C. Muñoz Velasco</span>
+                    </h1>
+                    <p class="hero__subtitle">
+                        Clínica podológica especializada con más de 15 años de experiencia. 
+                        Tratamientos personalizados para cada paciente.
+                    </p>
+                    <div class="hero__cta">
+                        <a href="tel:+34635140334" class="btn btn--primary">
+                            <span class="btn__icon" aria-hidden="true">📞</span>
+                            Llamar ahora
+                        </a>
+                        <a href="#servicios" class="btn btn--secondary">
+                            Ver servicios
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre Nosotros -->
+        <section id="nosotros" class="about" aria-labelledby="about-title">
+            <div class="container">
+                <div class="about__content">
+                    <div class="about__image fade-in">
+                        <span class="about__image-placeholder" aria-hidden="true">👩‍⚕️</span>
+                    </div>
+                    <div class="about__text fade-in">
+                        <h2 id="about-title">Profesionales dedicados a tu bienestar</h2>
+                        <p>
+                            En nuestra clínica podológica de Peñaranda de Bracamonte combinamos 
+                            la experiencia profesional con las técnicas más avanzadas para ofrecer 
+                            tratamientos efectivos y personalizados.
+                        </p>
+                        <p>
+                            Cada paciente es único, por eso realizamos un diagnóstico completo 
+                            antes de proponer cualquier tratamiento. Tu confianza y comodidad 
+                            son nuestra prioridad.
+                        </p>
+                        <div class="about__features">
+                            <div class="about__feature">
+                                <span class="about__feature-icon" aria-hidden="true">✓</span>
+                                <span>Profesionales titulados</span>
+                            </div>
+                            <div class="about__feature">
+                                <span class="about__feature-icon" aria-hidden="true">✓</span>
+                                <span>Equipamiento moderno</span>
+                            </div>
+                            <div class="about__feature">
+                                <span class="about__feature-icon" aria-hidden="true">✓</span>
+                                <span>Trato personalizado</span>
+                            </div>
+                            <div class="about__feature">
+                                <span class="about__feature-icon" aria-hidden="true">✓</span>
+                                <span>Primeras marcas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Servicios -->
+        <section id="servicios" class="services" aria-labelledby="services-title">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-header__label">Servicios</span>
+                    <h2 id="services-title" class="section-header__title">Nuestros tratamientos</h2>
+                    <div class="section-header__line"></div>
+                </header>
+
+                <div class="services__grid">
+                    <article class="service-card">
+                        <div class="service-card__icon" aria-hidden="true">💅</div>
+                        <h3 class="service-card__title">Quiropodia</h3>
+                        <p class="service-card__description">
+                            Tratamiento completo de durezas, callosidades, 
+                            helomas y cuidado general del pie.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__icon" aria-hidden="true">🔧</div>
+                        <h3 class="service-card__title">Uñas encarnadas</h3>
+                        <p class="service-card__description">
+                            Tratamiento especializado de onicocriptosis con 
+                            técnicas mínimamente invasivas.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__icon" aria-hidden="true">👟</div>
+                        <h3 class="service-card__title">Plantillas personalizadas</h3>
+                        <p class="service-card__description">
+                            Estudio biomecánico y diseño de plantillas 
+                            ortopédicas a medida.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__icon" aria-hidden="true">🩺</div>
+                        <h3 class="service-card__title">Pie diabético</h3>
+                        <p class="service-card__description">
+                            Prevención y tratamiento especializado para 
+                            pacientes diabéticos.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__icon" aria-hidden="true">🦠</div>
+                        <h3 class="service-card__title">Hongos y papilomas</h3>
+                        <p class="service-card__description">
+                            Diagnóstico y tratamiento de infecciones 
+                            fúngicas y víricas del pie.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__icon" aria-hidden="true">👶</div>
+                        <h3 class="service-card__title">Podología infantil</h3>
+                        <p class="service-card__description">
+                            Revisión y seguimiento del desarrollo 
+                            podológico en niños.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" class="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-header__label">Contacto</span>
+                    <h2 id="contact-title" class="section-header__title">¿Dónde encontrarnos?</h2>
+                    <div class="section-header__line"></div>
+                </header>
+
+                <div class="contact__content">
+                    <div class="contact__info fade-in">
+                        <a href="tel:+34635140334" class="contact__item">
+                            <div class="contact__item-icon" aria-hidden="true">📞</div>
+                            <div class="contact__item-content">
+                                <h3>Teléfono</h3>
+                                <p>635 14 03 34</p>
+                            </div>
+                        </a>
+
+                        <a href="mailto:prueba@gmail.com" class="contact__item">
+                            <div class="contact__item-icon" aria-hidden="true">✉️</div>
+                            <div class="contact__item-content">
+                                <h3>Email</h3>
+                                <p>prueba@gmail.com</p>
+                            </div>
+                        </a>
+
+                        <a href="https://maps.google.com/?q=C.+Arapiles,+3,+37300+Peñaranda+de+Bracamonte,+Salamanca" 
+                           target="_blank" 
+                           rel="noopener noreferrer" 
+                           class="contact__item">
+                            <div class="contact__item-icon" aria-hidden="true">📍</div>
+                            <div class="contact__item-content">
+                                <h3>Dirección</h3>
+                                <p>C. Arapiles, 3<br>37300 Peñaranda de Bracamonte, Salamanca</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="contact__map fade-in">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3005.5!2d-5.219!3d40.917!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDU1JzAxLjIiTiA1wrAxMycwOC40Ilc!5e0!3m2!1ses!2ses!4v1600000000000!5m2!1ses!2ses"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Ubicación de la Clínica Podológica en Google Maps">
+                        </iframe>
+                    </div>
+
+                    <div class="contact__cta fade-in">
+                        <h3>¿Necesitas una cita?</h3>
+                        <p>Llámanos y te atenderemos lo antes posible</p>
+                        <a href="tel:+34635140334" class="btn btn--primary">
+                            <span class="btn__icon" aria-hidden="true">📞</span>
+                            635 14 03 34
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__logo">
+                    <span class="footer__logo-icon" aria-hidden="true">🦶</span>
+                    <span class="footer__logo-text">C. Muñoz Velasco</span>
+                </div>
+                <p class="footer__copy">
+                    © <span id="current-year"></span> Clínica Podológica C. Muñoz Velasco. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JSON-LD Schema para SEO Local -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Podiatrist",
+        "name": "Clínica Podológica C. Muñoz Velasco",
+        "description": "Clínica podológica especializada en Peñaranda de Bracamonte. Tratamientos de quiropodia, uñas encarnadas, plantillas personalizadas, pie diabético y más.",
+        "url": "https://www.clinicapodologica-penaranda.es",
+        "telephone": "+34635140334",
+        "email": "prueba@gmail.com",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "C. Arapiles, 3",
+            "addressLocality": "Peñaranda de Bracamonte",
+            "addressRegion": "Salamanca",
+            "postalCode": "37300",
+            "addressCountry": "ES"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 40.9167,
+            "longitude": -5.2167
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "09:00",
+                "closes": "14:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "17:00",
+                "closes": "20:00"
+            }
+        ],
+        "priceRange": "€€",
+        "medicalSpecialty": "Podiatry",
+        "availableService": [
+            {
+                "@type": "MedicalProcedure",
+                "name": "Quiropodia",
+                "description": "Tratamiento de durezas, callosidades y cuidado general del pie"
+            },
+            {
+                "@type": "MedicalProcedure",
+                "name": "Tratamiento de uñas encarnadas",
+                "description": "Tratamiento especializado de onicocriptosis"
+            },
+            {
+                "@type": "MedicalProcedure",
+                "name": "Plantillas ortopédicas personalizadas",
+                "description": "Estudio biomecánico y diseño de plantillas a medida"
+            },
+            {
+                "@type": "MedicalProcedure",
+                "name": "Tratamiento pie diabético",
+                "description": "Prevención y tratamiento para pacientes diabéticos"
+            }
+        ],
+        "sameAs": []
+    }
+    </script>
+
+    <!-- JavaScript -->
+    <script>
+        // ========================================
+        // Navegación móvil
+        // ========================================
+        const navToggle = document.querySelector('.nav__toggle');
+        const navMenu = document.querySelector('.nav__menu');
+        const navOverlay = document.querySelector('.nav__overlay');
+        const navLinks = document.querySelectorAll('.nav__link');
+
+        function toggleMenu() {
+            const isOpen = navMenu.classList.toggle('active');
+            navToggle.classList.toggle('active');
+            navOverlay.classList.toggle('active');
+            navToggle.setAttribute('aria-expanded', isOpen);
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+        }
+
+        function closeMenu() {
+            navMenu.classList.remove('active');
+            navToggle.classList.remove('active');
+            navOverlay.classList.remove('active');
+            navToggle.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+        }
+
+        navToggle.addEventListener('click', toggleMenu);
+        navOverlay.addEventListener('click', closeMenu);
+        navLinks.forEach(link => link.addEventListener('click', closeMenu));
+
+        // Cerrar con Escape
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && navMenu.classList.contains('active')) {
+                closeMenu();
+            }
+        });
+
+        // ========================================
+        // Header scroll effect
+        // ========================================
+        const header = document.querySelector('.header');
+        let lastScroll = 0;
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+            
+            lastScroll = currentScroll;
+        }, { passive: true });
+
+        // ========================================
+        // Intersection Observer para animaciones
+        // ========================================
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Observar elementos con fade-in
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Observar service cards con delay escalonado
+        document.querySelectorAll('.service-card').forEach((card, index) => {
+            card.style.transitionDelay = `${index * 0.1}s`;
+            observer.observe(card);
+        });
+
+        // ========================================
+        // Año actual en footer
+        // ========================================
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // ========================================
+        // Smooth scroll para navegación
+        // ========================================
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerHeight = document.querySelector('.header').offsetHeight;
+                    const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - headerHeight;
+                    
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
